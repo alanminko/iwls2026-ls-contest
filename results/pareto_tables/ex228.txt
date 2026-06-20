@@ -1,0 +1,27 @@
+ex228 VBS delay/area frontier by participant
+
+Level  cuhk freiburg hkust   lix ningbo nthu   ntu  nup sjtu1 sjtu2  thu  ucla   VBS
+----- ----- -------- ----- ----- ------ ---- ----- ---- ----- ----- ---- ----- -----
+   14                                                                    16343 16343
+   15                                   6747 12877      13276       8257 12779  6747
+   16 13247     6356 14160         8919 6396 12507 6126 12815 13447 8255 12601  6126
+   17 12716     6168 13716         8890 6237  8232 5978 12719                   5978
+   18 12674     5917               8698 6064  8068 5945 12717       6645 12384  5917
+   20           5890 11966              5986  6080                  6145        5890
+   21                11910                    5778                  6141        5778
+   22           5719                          5776                              5719
+   23                11865 25649                   4427                         4427
+   24                      25202              5771 4200                         4200
+   25                                              4125                  12256  4125
+   26                                              4119                         4119
+   27           5644                               4085                         4085
+   30           5633                               4056                         4056
+   31                                              4034                         4034
+   32                                              4023                  12145  4023
+   33                                              4019                         4019
+   34                                              4008                         4008
+   35                                              4006                         4006
+   37                                              4005                         4005
+   39                                              4003                         4003
+
+Entries are AIG AND-node counts at the exact listed level after functional validation and per-team Pareto pruning; blank means no participant Pareto point at that exact VBS level.

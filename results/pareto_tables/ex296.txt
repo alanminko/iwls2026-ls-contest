@@ -1,0 +1,13 @@
+ex296 VBS delay/area frontier by participant
+
+Level  cuhk freiburg hkust   lix ningbo nthu   ntu  nup sjtu1 sjtu2   thu  ucla  VBS
+----- ----- -------- ----- ----- ------ ---- ----- ---- ----- ----- ----- ----- ----
+   14                12770              9468 10453 8188 11589 12182       10063 8188
+   15 11489     8145 12747         8454 6935 10341 7678 11231 12098 10976       6935
+   16 11399     6392 12742         8296 6577  9393 7666              7947  9896 6392
+   21                                              6300                         6300
+   22                11244 23144              7018 6235                         6235
+   24                      23130              6975 6223                         6223
+   27                                         6967 6217                         6217
+
+Entries are AIG AND-node counts at the exact listed level after functional validation and per-team Pareto pruning; blank means no participant Pareto point at that exact VBS level.

@@ -1,0 +1,28 @@
+ex217 VBS delay/area frontier by participant
+
+Level cuhk freiburg hkust lix ningbo nthu ntu nup sjtu1 sjtu2 thu ucla VBS
+----- ---- -------- ----- --- ------ ---- --- --- ----- ----- --- ---- ---
+   11                            426                                   426
+   12                            412                          697      412
+   13  536                       368  445                     632      368
+   14  514                       318  418 805 406   474       614      318
+   15                            309  392 651 380   468       521  439 309
+   16  457      318              308  387 603 373   445       478      308
+   17  446      311  1555        301  376 388       429       410      301
+   18  419           1134        298  375     362   426       393  432 298
+   22  378                       297  356 346 350   394                297
+   23           292                   353 341       393   534      376 292
+   38           285                           340   385            311 285
+   41                                     279 335                      279
+   42           281                       278                          278
+   43                                     277                      297 277
+   44                                     276 334                      276
+   45                                     275                      295 275
+   46                                     274                          274
+   47                                     273                      289 273
+   69                                                              268 268
+   71                                                              263 263
+   74                                                              261 261
+   76                                                              257 257
+
+Entries are AIG AND-node counts at the exact listed level after functional validation and per-team Pareto pruning; blank means no participant Pareto point at that exact VBS level.

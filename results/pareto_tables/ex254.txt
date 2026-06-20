@@ -1,0 +1,36 @@
+ex254 VBS delay/area frontier by participant
+
+Level cuhk freiburg hkust lix ningbo nthu  ntu  nup sjtu1 sjtu2  thu ucla  VBS
+----- ---- -------- ----- --- ------ ---- ---- ---- ----- ----- ---- ---- ----
+   14                                          3418                       3418
+   15                           1829 3767      1502  4632                 1502
+   16 7424     1039  6318       1643 3602 4165 1439  3837  5648      4759 1039
+   20           623             1574 1911 3539 1350  3574       6844 4406  623
+   22           616             1545 1766 3128                  5635 4241  616
+   23           606             1535 1724 3109                  2625 4149  606
+   26                                1698       350                  3493  350
+   27                                           332                  3492  332
+   28                                           323                        323
+   29           580                       3106  320                        320
+   30                                     3006  315                        315
+   31                                     2981  310                        310
+   32                                           301                        301
+   33                                           298                        298
+   34                                           295                        295
+   35           575                       2958  291                        291
+   36           555                             289                        289
+   37                                     2954  287                        287
+   39                                           285                        285
+   40                                           279                        279
+   41                                           275                        275
+   44                                           270                        270
+   45                                           268                        268
+   47                                           265                        265
+   48                                           264                        264
+   50                                           263                        263
+   53                                           260                        260
+   66                                           259                        259
+   67                                           257                        257
+   71                                           256                        256
+
+Entries are AIG AND-node counts at the exact listed level after functional validation and per-team Pareto pruning; blank means no participant Pareto point at that exact VBS level.

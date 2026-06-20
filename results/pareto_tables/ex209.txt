@@ -1,0 +1,29 @@
+ex209 VBS delay/area frontier by participant
+
+Level cuhk freiburg hkust  lix ningbo nthu ntu nup sjtu1 sjtu2 thu ucla VBS
+----- ---- -------- ----- ---- ------ ---- --- --- ----- ----- --- ---- ---
+   11                             663  732     627   940           1056 627
+   12  743                        643  651 734 538   738       681  939 538
+   13  701      518               588  635 611 526   708   927 640  806 518
+   14  681      496               571  628 564 517   706   925 631  734 496
+   15  672      477               540  488 519 515   694            690 477
+   16  662                        538  471 516 511                  682 471
+   17  656      451               536  455     509                  613 451
+   19                     1517         444     508                  575 444
+   20                                  435 504                          435
+   21                                  428 498 504                  573 428
+   22           448       1456         425     501                      425
+   23                                  423                              423
+   24                     1448         421                              421
+   25                                  419                              419
+   26                                  402                              402
+   27                                  400                              400
+   28                                  398           663                398
+   29                                  397           661                397
+   30           428                    396 497       659                396
+   34                                  392     500                      392
+   41                                  390 463                          390
+   42                                  387 462                          387
+   43                                  385           651                385
+
+Entries are AIG AND-node counts at the exact listed level after functional validation and per-team Pareto pruning; blank means no participant Pareto point at that exact VBS level.

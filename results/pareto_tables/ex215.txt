@@ -1,0 +1,28 @@
+ex215 VBS delay/area frontier by participant
+
+Level cuhk freiburg hkust  lix ningbo nthu ntu nup sjtu1 sjtu2 thu ucla VBS
+----- ---- -------- ----- ---- ------ ---- --- --- ----- ----- --- ---- ---
+    9                             327  350     459   420                327
+   10  410            434         263  322 413 289   412   484      566 263
+   11  366      309   411         254  316 325 264   331   425 379  381 254
+   12  327      273   408              292 317 250   327       331  357 250
+   13  319            312         253  284 285 243   311       325  341 243
+   14                                  281     241   305       324  328 241
+   17                                          238   297            270 238
+   18           245       2029                 233   290            264 233
+   19  309                1972         273     232   289            235 232
+   20  307            300 1528                 231   287            225 225
+   22  298                1424         271                          222 222
+   23  292                1381                       280            216 216
+   25                                      249                      215 215
+   26                                  268                          210 210
+   35                                                               200 200
+   38                                                               196 196
+   40                                                               194 194
+   47                                                               192 192
+   48                                                               191 191
+   50                                                               190 190
+   60                                                               189 189
+   65                                                               188 188
+
+Entries are AIG AND-node counts at the exact listed level after functional validation and per-team Pareto pruning; blank means no participant Pareto point at that exact VBS level.
